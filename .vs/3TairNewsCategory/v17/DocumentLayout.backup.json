@@ -1,0 +1,240 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F68180CE-7800-4095-85D4-A7FF7AC9A9EB}|PresentLayer\\PresentLayer.csproj|c:\\users\\amits\\desktop\\practies.net\\3tairnewscategory\\presentlayer\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F68180CE-7800-4095-85D4-A7FF7AC9A9EB}|PresentLayer\\PresentLayer.csproj|solutionrelative:presentlayer\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F68180CE-7800-4095-85D4-A7FF7AC9A9EB}|PresentLayer\\PresentLayer.csproj|C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\presentlayer\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F68180CE-7800-4095-85D4-A7FF7AC9A9EB}|PresentLayer\\PresentLayer.csproj|solutionrelative:presentlayer\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91B7A020-4553-4683-988C-3B0B0F120686}|DAL\\DAL.csproj|C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\dal\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91B7A020-4553-4683-988C-3B0B0F120686}|DAL\\DAL.csproj|solutionrelative:dal\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91B7A020-4553-4683-988C-3B0B0F120686}|DAL\\DAL.csproj|C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\dal\\repos\\categoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91B7A020-4553-4683-988C-3B0B0F120686}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\categoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91B7A020-4553-4683-988C-3B0B0F120686}|DAL\\DAL.csproj|C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\dal\\interfaces\\icategoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91B7A020-4553-4683-988C-3B0B0F120686}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\icategoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91B7A020-4553-4683-988C-3B0B0F120686}|DAL\\DAL.csproj|C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\dal\\interfaces\\inewsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91B7A020-4553-4683-988C-3B0B0F120686}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\inewsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85C645D9-7818-4464-869D-E51EB8910C8D}|BLL\\BLL.csproj|C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\bll\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85C645D9-7818-4464-869D-E51EB8910C8D}|BLL\\BLL.csproj|solutionrelative:bll\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85C645D9-7818-4464-869D-E51EB8910C8D}|BLL\\BLL.csproj|C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\bll\\dto\\newsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85C645D9-7818-4464-869D-E51EB8910C8D}|BLL\\BLL.csproj|solutionrelative:bll\\dto\\newsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85C645D9-7818-4464-869D-E51EB8910C8D}|BLL\\BLL.csproj|C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\bll\\services\\newsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85C645D9-7818-4464-869D-E51EB8910C8D}|BLL\\BLL.csproj|solutionrelative:bll\\services\\newsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91B7A020-4553-4683-988C-3B0B0F120686}|DAL\\DAL.csproj|C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\dal\\repos\\newsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91B7A020-4553-4683-988C-3B0B0F120686}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\newsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F68180CE-7800-4095-85D4-A7FF7AC9A9EB}|PresentLayer\\PresentLayer.csproj|C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\presentlayer\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F68180CE-7800-4095-85D4-A7FF7AC9A9EB}|PresentLayer\\PresentLayer.csproj|solutionrelative:presentlayer\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91B7A020-4553-4683-988C-3B0B0F120686}|DAL\\DAL.csproj|C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\dal\\ef\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{91B7A020-4553-4683-988C-3B0B0F120686}|DAL\\DAL.csproj|solutionrelative:dal\\ef\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91B7A020-4553-4683-988C-3B0B0F120686}|DAL\\DAL.csproj|C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\dal\\ef\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91B7A020-4553-4683-988C-3B0B0F120686}|DAL\\DAL.csproj|solutionrelative:dal\\ef\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\PresentLayer\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "PresentLayer\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\PresentLayer\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "PresentLayer\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T14:12:06.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\BLL\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\BLL\\Services\\CategoryService.cs",
+              "RelativeToolTip": "BLL\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwAwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T17:04:27.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NewsDTO.cs",
+              "DocumentMoniker": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\BLL\\DTO\\NewsDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTO\\NewsDTO.cs",
+              "ToolTip": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\BLL\\DTO\\NewsDTO.cs",
+              "RelativeToolTip": "BLL\\DTO\\NewsDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T07:16:30.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "INewsRepo.cs",
+              "DocumentMoniker": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\DAL\\Interfaces\\INewsRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\INewsRepo.cs",
+              "ToolTip": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\DAL\\Interfaces\\INewsRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\INewsRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T05:49:54.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICategoryRepo.cs",
+              "DocumentMoniker": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\DAL\\Interfaces\\ICategoryRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\ICategoryRepo.cs",
+              "ToolTip": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\DAL\\Interfaces\\ICategoryRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\ICategoryRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T14:17:02.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NewsController.cs",
+              "DocumentMoniker": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\PresentLayer\\Controllers\\NewsController.cs",
+              "RelativeDocumentMoniker": "PresentLayer\\Controllers\\NewsController.cs",
+              "ToolTip": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\PresentLayer\\Controllers\\NewsController.cs",
+              "RelativeToolTip": "PresentLayer\\Controllers\\NewsController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T07:40:31.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryRepo.cs",
+              "DocumentMoniker": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\DAL\\Repos\\CategoryRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\CategoryRepo.cs",
+              "ToolTip": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\DAL\\Repos\\CategoryRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\CategoryRepo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T14:14:39.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataAccessFactory.cs",
+              "DocumentMoniker": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\DAL\\DataAccessFactory.cs",
+              "RelativeDocumentMoniker": "DAL\\DataAccessFactory.cs",
+              "ToolTip": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\DAL\\DataAccessFactory.cs",
+              "RelativeToolTip": "DAL\\DataAccessFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T06:29:15.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NewsService.cs",
+              "DocumentMoniker": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\BLL\\Services\\NewsService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\NewsService.cs",
+              "ToolTip": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\BLL\\Services\\NewsService.cs",
+              "RelativeToolTip": "BLL\\Services\\NewsService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T07:14:42.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NewsRepo.cs",
+              "DocumentMoniker": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\DAL\\Repos\\NewsRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\NewsRepo.cs",
+              "ToolTip": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\DAL\\Repos\\NewsRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\NewsRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T05:46:45.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\PresentLayer\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "PresentLayer\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\PresentLayer\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "PresentLayer\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T13:38:02.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "News.cs",
+              "DocumentMoniker": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\DAL\\EF\\News.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\News.cs",
+              "ToolTip": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\DAL\\EF\\News.cs",
+              "RelativeToolTip": "DAL\\EF\\News.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T07:16:37.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\DAL\\EF\\Model1.edmx",
+              "RelativeDocumentMoniker": "DAL\\EF\\Model1.edmx",
+              "ToolTip": "C:\\Users\\amits\\Desktop\\Practies.net\\3TairNewsCategory\\DAL\\EF\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "DAL\\EF\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-09-09T05:41:39.876Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
